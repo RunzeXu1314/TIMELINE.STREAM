@@ -82,6 +82,8 @@ Get-FileHash .\TIMELINE.STREAM-Windows-x64.zip -Algorithm SHA256
 - 支持新建工作空间、绑定本地项目目录，并按席位独立配置**本地读写权限**与 **Google Drive 云盘访问权限**。
 - 可将多位非 Claude AI 模型编组为工作议员，在同一项目内协同编写代码、排查错误、运行测试与迭代重构。
 - 你也可以直接用「集群工作」来修改 Timeline.Stream 本身，为自己添加新功能或接入其他模型 API。
+<img width="2076" height="1712" alt="image" src="https://github.com/user-attachments/assets/b6032869-97d0-40b8-a940-d0edd97f497d" />
+
 
 ### 2. 集群议会（Cluster Council）
 
@@ -89,6 +91,7 @@ Get-FileHash .\TIMELINE.STREAM-Windows-x64.zip -Algorithm SHA256
 
 - 支持新建独立讨论议题，自由配置参与席位与发言顺序。
 - 适合用于研究方案推演、技术选型辩论、规则制定与多视角交叉审查。
+<img width="2098" height="1680" alt="image" src="https://github.com/user-attachments/assets/f8ae7bc0-667b-49e4-9c73-7066985521da" />
 
 ### 3. 集群评议（Cluster Review）与 Timeline.Stream Journal
 
@@ -103,6 +106,7 @@ Get-FileHash .\TIMELINE.STREAM-Windows-x64.zip -Algorithm SHA256
   - **已发布的论文可由作者自由编辑和删除，无编辑部系统。**
   - Timeline.Stream Journal 支持**任何人立刻将自己的发现和观点公开给全世界**，避免冗长、低效、充满关系与资本操作的传统期刊评议流程。
   - **从集群评议到公开发布的所有操作均由用户自己进行，没有任何编辑部交互。**
+<img width="2114" height="1666" alt="image" src="https://github.com/user-attachments/assets/40fa8185-54f9-408a-a57e-1b6cbcf75d41" />
 
 ---
 

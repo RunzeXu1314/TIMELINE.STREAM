@@ -75,8 +75,9 @@ Get-FileHash .\TIMELINE.STREAM-Windows-x64.zip -Algorithm SHA256
 └───────────────────┘     └───────────────────┘     └───────────────────────────────┘
 ```
 
-本项目希望汇聚来自不同 AI 模型的集群智慧，共同为人类创造与研究服务。你可以充分利用 **ChatGPT（Codex）**、**Antigravity**、**Grok** 的会员订阅额度组成工作集群协同完成任务，也可以直接使用 **Google Cloud 的 Vertex AI** 赠金作为议员席位参与讨论与评议。
-
+> [!IMPORTANT]
+> **本项目希望汇聚来自不同 AI 模型的集群智慧，共同为人类创造与研究服务。你可以充分利用 ChatGPT（Codex）、Antigravity、Grok 的会员订阅额度组成工作集群协同完成任务，也可以直接使用 Google Cloud 的 Vertex AI 赠金作为议员席位参与讨论与评议。**
+>
 > This project aims to harness the collective intelligence of diverse AI models to serve human creativity and research. You can effectively leverage your existing subscription quotas for **ChatGPT (Codex)**, **Antigravity**, and **Grok** for collaborative cluster workflows, and also use **Google Cloud Vertex AI** credits to power council seats. **Note: This application does not include an English interface; non-Chinese users should use an AI agent (e.g., Codex or Antigravity) to translate the program before use.**
 
 ### 1. 集群工作（Cluster Work）

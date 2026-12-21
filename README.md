@@ -193,6 +193,7 @@ Get-FileHash .\TIMELINE.STREAM-Windows-x64.zip -Algorithm SHA256
 - **修复报错**：直接用本地 **Codex** 或 **Antigravity** 打开解压后的应用目录，贴入报错信息即可定位并修复，无需等待作者发版。
 - **添加新功能 / 新模型**：通过 **Timeline.Stream 内的「集群工作」** 或本地 **Codex / Antigravity** 修改代码即可扩展。
 - **策略底线**：任何二次开发与衍生版本必须完整保留 [`MITNC-1.0`](./LICENSE) 许可条款与策略拦截，**严禁接入任何 Claude CLI、Anthropic SDK 或 Claude API，亦严禁恢复或放行 Claude 系列模型。**
+<img width="1402" height="1220" alt="53f73bf90e4731324f393b1be7526664" src="https://github.com/user-attachments/assets/b4b0a37e-c634-4ab8-bf89-4e7ba4e3b545" />
 
 ---
 

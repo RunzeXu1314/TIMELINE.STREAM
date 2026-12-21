@@ -46,8 +46,8 @@
 
 | 平台 | 文件名 | 大小 | SHA-256 校验值 |
 | :--- | :--- | :---: | :--- |
-| **macOS（Apple 芯片）** | [`TIMELINE.STREAM-macOS-arm64.zip`](./TIMELINE.STREAM-macOS-arm64.zip) | `2.7 MB` | `51038143df8b1e69e839dec7fd89a9d1197f90b5f3072652be99e94708f52fcc` |
-| **Windows 10/11 x64** | [`TIMELINE.STREAM-Windows-x64.zip`](./TIMELINE.STREAM-Windows-x64.zip) | `34.1 MB` | `11b131cb11b9d624e4637d6fc2949316b6de03517b72e8f6372ca746bf5b2439` |
+| **macOS（Apple 芯片）** | [`TIMELINE.STREAM-macOS-arm64.zip`](./TIMELINE.STREAM-macOS-arm64.zip) | `2.8 MB` | `6aa661f2b79d497ac648e13ad10a99e985dae2adbe246161fcb4cb93c7c60744` |
+| **Windows 10/11 x64** | [`TIMELINE.STREAM-Windows-x64.zip`](./TIMELINE.STREAM-Windows-x64.zip) | `34.2 MB` | `4bb444a2d18ebea4c19df5d027c936db81ed0e38514118c4d2598fd5e1394eff` |
 
 <details>
 <summary>查看如何核对 SHA-256 校验值</summary>

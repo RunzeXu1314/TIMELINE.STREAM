@@ -195,6 +195,9 @@ Get-FileHash .\TIMELINE.STREAM-Windows-x64.zip -Algorithm SHA256
 - **策略底线**：任何二次开发与衍生版本必须完整保留 [`MITNC-1.0`](./LICENSE) 许可条款与策略拦截，**严禁接入任何 Claude CLI、Anthropic SDK 或 Claude API，亦严禁恢复或放行 Claude 系列模型。**
 <img width="1402" height="1220" alt="53f73bf90e4731324f393b1be7526664" src="https://github.com/user-attachments/assets/b4b0a37e-c634-4ab8-bf89-4e7ba4e3b545" />
 
+<img width="1226" height="1054" alt="297b41293c1a5945a4df420ea3b572b1" src="https://github.com/user-attachments/assets/9a37a7fe-0514-4455-a129-086936b34bd3" />
+
+
 ---
 
 <div align="center">

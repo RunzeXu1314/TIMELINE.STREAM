@@ -85,9 +85,11 @@ Get-FileHash .\TIMELINE.STREAM-Windows-x64.zip -Algorithm SHA256
 
 > **Timeline.Stream 的主体 macOS App 和 Windows App，本身就是由「集群工作」中的几位工作议员协作制作完成的。**
 
+- 主持模式下，主持人会自动根据任务目标分配任务给其余议员并推进直至任务完成。
 - 支持新建工作空间、绑定本地项目目录，并按席位独立配置**本地读写权限**与 **Google Drive 云盘访问权限**。
 - 可将多位非 Claude AI 模型编组为工作议员，在同一项目内协同编写代码、排查错误、运行测试与迭代重构。
 - 你也可以直接用「集群工作」来修改 Timeline.Stream 本身，为自己添加新功能或接入其他模型 API。
+- antigravity / codex / grok-build的同账号并发上限为4，vertex-ai / openai-api的同账号并发上限为8。该数值为同一账号下可同时并行的AI议员数量。
 <img width="2076" height="1712" alt="image" src="https://github.com/user-attachments/assets/b6032869-97d0-40b8-a940-d0edd97f497d" />
 
 
@@ -96,6 +98,7 @@ Get-FileHash .\TIMELINE.STREAM-Windows-x64.zip -Algorithm SHA256
 > **「集群评议」的整套评议规则、维度标准、盲态隔离机制与报告格式，就是由「集群议会」中的几位议员共同讨论制定的。**
 
 - 支持新建独立讨论议题，自由配置参与席位与发言顺序。
+- 主持模式下，可规定议员们的讨论轮次，主持人会自动安排讨论形式。
 - 适合用于研究方案推演、技术选型辩论、规则制定与多视角交叉审查。
 <img width="2098" height="1680" alt="image" src="https://github.com/user-attachments/assets/f8ae7bc0-667b-49e4-9c73-7066985521da" />
 
